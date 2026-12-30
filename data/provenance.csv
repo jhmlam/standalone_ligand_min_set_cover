@@ -1,0 +1,4 @@
+file,ligand,source,fetched_utc,sha256
+7ACF.cif.gz,R6W,https://files.rcsb.org/download/7ACF.cif.gz,2026-12-29T05:29:11.001008+00:00,f9491a2cdce2f135b17a30ae1f79a04085229b9ba99922eaea0348fab6aead68
+5JWM.cif.gz,6ON,https://files.rcsb.org/download/5JWM.cif.gz,2026-12-29T05:28:54.123278+00:00,805c09bb2d3b422973967b15fa6e3585e287061eff43f24fc98024c1f2558350
+9R5N.cif.gz,A1JCU,https://files.rcsb.org/download/9R5N.cif.gz,2026-12-29T05:29:34.796336+00:00,85f2f0e3554cc2123ad5340d59fc06f5f590e2235e2d33f6651d5651a81031e7

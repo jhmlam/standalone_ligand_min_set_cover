@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software if you use or adapt the example. Acknowledge
+  Ritz-1 StructurePrep as the source of the crystal pocket algorithm.
+  See AUTHORS.md for attribution and LICENSE for the software terms.
+type: software
+title: "Minimum set cover for crystallographic ligand pockets"
+authors:
+  - family-names: Lam
+    given-names: Jordy Homing
+abstract: >-
+  This standalone example finds the smallest sets of protein copies that
+  cover all contacted ligand heavy atoms in a crystal. It compares the
+  asymmetric unit and deposited biological assemblies with crystallographic
+  neighbors and writes a reconstructed mmCIF file for each minimum solution.
+keywords:
+  - minimum set cover
+  - protein crystallography
+  - ligand binding sites
+  - crystal symmetry
+references:
+  - type: software
+    title: "Ritz-1: Structure preparation and protein homology modelling (ritz-structureprep)"
+    authors:
+      - family-names: Lam
+        given-names: Jordy Homing
+    version: 0.1.0
